@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Brick Breaker — Web</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+<header class="header">
+<div>
+<div class="title">Brick Breaker</div>
+<div class="subtle">Arrow keys / Mouse to move • Space to pause • R to restart</div>
+</div>
+<div class="hud">
+<span class="tag" id="scoreTag">Score: 0</span>
+<span class="tag" id="livesTag">Lives: 3</span>
+<span class="tag" id="levelTag">Level: 1</span>
+</div>
+</header>
+
+
+<div class="canvas-wrap">
+<canvas id="game" width="800" height="600"></canvas>
+<div id="overlay" class="overlay hidden"></div>
+</div>
+
+
+<footer class="footer">
+<div>Built for web canvas 🧱🕹️</div>
+<button class="btn" id="restartBtn" title="Restart (R)">Restart</button>
+</footer>
+</div>
+</div>
+
+
+<script src="game.js"></script>
+</body>
+</html>
